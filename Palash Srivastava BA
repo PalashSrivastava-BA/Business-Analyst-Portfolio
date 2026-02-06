@@ -1,0 +1,33 @@
+business-analyst-portfolio/
+│
+├── README.md
+│
+├── 01_Fintech_Bank_API_Integration/
+│   ├── BRD.md
+│   ├── FRD.md
+│   ├── SRS.md
+│   ├── API_Flow_Diagram.png
+│   ├── Request & Responses.md
+│   ├── Wireframes.md
+│   ├── Workflow.md
+│   ├── Validations.md
+│   ├── Error_Codes.md
+│   └── Assumptions_Risks.md
+│
+├── 02_Loan_Management_System/
+│   ├── User_Stories.md
+│   ├── Process_Flow.png
+│   ├── Test_Scenarios.md
+│   └── Acceptance_Criteria.md
+│
+├── 03_Data_Analysis_PowerBI/
+│   ├── Business_Questions.md
+│   ├── Excel.sql
+│   ├── SQL_Queries.sql
+│   ├── Dashboard_Insights.md
+│
+└── 04_GenAI_for_BA/
+    ├── BRD_with_AI.md
+    ├── FRD_with_AI.md
+    ├── TestCases_with_AI.md
+    └── Release_Notes.md
